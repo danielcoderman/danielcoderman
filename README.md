@@ -2,7 +2,7 @@
 
 Android engineer working in Kotlin and Jetpack Compose. I'm drawn to the parts of an app that are easy to get subtly wrong: data correctness, sync behavior, and architecture that holds up as an app grows.
 
-**Currently:** looking for my first full-time Android role. Open to relocation.
+**Currently:** contributing to Thunderbird for Android and looking for a full-time Android role. Open to relocation.
 
 ---
 
@@ -28,6 +28,12 @@ The backend the app talked to, which meant designing the sync contract from both
 Node.js · Express · PostgreSQL · Sequelize
 
 → [SeriesMinifigCatalogRestApiPublic](https://github.com/danielcoderman/SeriesMinifigCatalogRestApiPublic)
+
+### Open Source
+
+I contribute to [Thunderbird for Android](https://github.com/thunderbird/thunderbird-android), Mozilla's open-source email client with 1M+ downloads on Google Play.
+
+- **[Sender identity fix (#11432)](https://github.com/thunderbird/thunderbird-android/pull/11432)**: messages edited as new silently used the account's default identity instead of the original sender identity. Root-caused the fallback in the compose flow, extended identity matching to consider display name as well as email, and covered the new behavior with unit tests. Shipped in the Thunderbird 24 release.
 
 ---
 
