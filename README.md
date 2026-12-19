@@ -1,8 +1,8 @@
 # Daniel Reyes
 
-Android engineer working in Kotlin and Jetpack Compose. I'm drawn to the parts of an app that are easy to get subtly wrong: data correctness, sync behavior, and architecture that holds up as an app grows.
+Software engineer and computer science graduate from UC Santa Cruz who enjoys solving hard problems. Kotlin is my main language and Android is where I have the most experience. I'm drawn to the parts of a system that are easy to get subtly wrong, like data correctness, sync behavior, and architecture that holds up as a project grows.
 
-**Currently:** contributing to Thunderbird for Android and looking for a full-time Android role. Open to relocation.
+Currently looking for a full-time software engineering role. I'm open to Android, Kotlin backend, and general software engineering, and open to relocation.
 
 ---
 
@@ -10,7 +10,7 @@ Android engineer working in Kotlin and Jetpack Compose. I'm drawn to the parts o
 
 An offline-first Android app for browsing and tracking LEGO® Collectible Minifigures. Shipped on Google Play, now open-sourced.
 
-The interesting problems weren't in the UI. They were in keeping local and remote state consistent:
+The interesting problems weren't in the UI. They were in keeping local and remote state consistent.
 
 - **Incremental sync** against a persisted last-fetched timestamp, so the client pulls only what changed
 - **Single-transaction upserts** using partial entity models, updating server-owned catalog data while preserving user state like collected, favorited, and wishlisted
@@ -31,9 +31,9 @@ Node.js · Express · PostgreSQL · Sequelize
 
 ### Open Source
 
-I contribute to [Thunderbird for Android](https://github.com/thunderbird/thunderbird-android), Mozilla's open-source email client with 1M+ downloads on Google Play.
+My first open-source contribution was merged into [Thunderbird for Android](https://github.com/thunderbird/thunderbird-android), Mozilla's open-source email client with 1M+ downloads on Google Play.
 
-- **[Sender identity fix (#11432)](https://github.com/thunderbird/thunderbird-android/pull/11432)**: messages edited as new silently used the account's default identity instead of the original sender identity. Root-caused the fallback in the compose flow, extended identity matching to consider display name as well as email, and covered the new behavior with unit tests. Shipped in the Thunderbird 24 release.
+- **[Sender identity fix (#11432)](https://github.com/thunderbird/thunderbird-android/pull/11432)** fixed a bug where an email edited as a new message silently used the account's default identity instead of the original sender identity. I root-caused the fallback in the message compose flow, extended identity matching to consider display name as well as email, and covered the new behavior with unit tests. Shipped in the Thunderbird 24 release.
 
 ---
 
